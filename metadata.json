@@ -1,0 +1,6 @@
+{
+  "uuid": "osk-toggle@erhai",
+  "name": "On-screen Keyboard Button",
+  "description": "Top bar button that shows or hides the on-screen keyboard",
+  "shell-version": ["50"]
+}
